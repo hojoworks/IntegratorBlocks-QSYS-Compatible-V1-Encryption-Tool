@@ -1,4 +1,4 @@
-# Q-SYS Plugin Encryption Tool - A Dependency Free Implimentation in Both PowerShell & Bash
+# Q-SYS Plugin Encryption Tool - A Dependency Free Implementation in Both PowerShell & Bash
 
 ## Provenance and Reverse-Engineering Note
 
