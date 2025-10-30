@@ -12,25 +12,25 @@ For provenance please see the [documentation project](https://github.com/hojowor
 chmod +x implementation/encrypt_plugin.sh
 
 # Encrypt a plugin
-./implementation/encrypt_plugin.sh encrypt input.qplug output.qplugx
+./encrypt_plugin.sh encrypt input.qplug output.qplugx
 
 # Validate encrypted file
-./implementation/encrypt_plugin.sh validate encrypted.qplugx
+./encrypt_plugin.sh validate encrypted.qplugx
 
 # Show help
-./implementation/encrypt_plugin.sh help
+./encrypt_plugin.sh help
 ```
 
 ### PowerShell Implementation  
 ```powershell
 # Encrypt a plugin
-.\implementation\encrypt_plugin.ps1 encrypt input.qplug output.qplugx
+.\encrypt_plugin.ps1 encrypt input.qplug output.qplugx
 
 # Validate encrypted file
-.\implementation\encrypt_plugin.ps1 validate encrypted.qplugx
+.\encrypt_plugin.ps1 validate encrypted.qplugx
 
 # Show help
-.\implementation\encrypt_plugin.ps1 help
+.\encrypt_plugin.ps1 help
 ```
 
 ### Requirements
